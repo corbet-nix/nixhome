@@ -3,7 +3,7 @@
 A catalogue of the self-hosted applications that run a household, and a nixidy module that
 declares them: applications whose record is **what you own** (`belongings`) and applications whose
 record is **what runs out or comes round** (`housekeeping`). The module defines into
-[nixk3s](https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch)'s app grammar and renders no Kubernetes
+[nixk3s](https://git.corbet.ch/corbet-nix/nixk3s)'s app grammar and renders no Kubernetes
 object of its own.
 
 This repository is one module in a family of independently usable `nix*` repositories. It takes
